@@ -1,5 +1,9 @@
 # Cool Things
 
+## October 2026
+
+[ledge.sh](https://github.com/ledgesh/ledge) is another one of those what-if-markdown-was-also-a-jupyter-notebook thing for SREs to document runbook processes.
+
 ## September 2026
 
 [jgrep](https://github.com/keltokhy/jgrep) is grep but the pattern is a description instead of a regex. Calls out to a decision making (rather than token producing) model called jev.
