@@ -126,6 +126,8 @@ Immanent: inherent. Or: within the limits of possible experience or knowledge (o
 
 Impugn: dispute the truth, honesty, or validity of a statement. call into question.
 
+Incohate: incomplete, formless, incoherent.
+
 Ineluctable: unable to be resisted or avoided, inescapable.
 
 Inoculate: to introduce something into the mind.
